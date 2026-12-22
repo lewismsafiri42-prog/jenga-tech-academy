@@ -1,0 +1,511 @@
+/* ---------- Container: centers content, limits width ---------- */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;            /* centers horizontally */
+  padding-inline: var(--space-sm);/* breathing room on phone edges */
+}
+
+/* ---------- Skip link ---------- */
+.skip-link {
+  position: absolute;
+  top: -100px;                    /* parked off-screen */
+  left: var(--space-sm);
+  background: var(--color-white);
+  color: var(--color-navy);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius);
+  font-weight: 600;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  top: var(--space-sm);           /* slides into view on Tab */
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background-color: var(--color-navy);
+  position: sticky;               /* stays at the top while scrolling */
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* logo left, button right */
+  flex-wrap: wrap;                /* lets the open menu drop to a new line */
+  padding-block: var(--space-sm);
+}
+
+/* Focus ring in the header: accent shows better on navy */
+.site-header :focus-visible,
+.site-footer :focus-visible {
+  outline-color: var(--color-accent);
+}
+
+.logo {
+  color: var(--color-white);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo-accent {
+  color: var(--color-accent);     /* your accent color, put to work! */
+}
+
+/* ---------- Hamburger button (hidden unless JS is active) ---------- */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  padding: 0.75rem 0.5rem;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+/* Three lines made from ONE span + its ::before and ::after */
+.hamburger,
+.hamburger::before,
+.hamburger::after {
+  display: block;
+  width: 24px;
+  height: 3px;
+  background-color: var(--color-white);
+  border-radius: 2px;
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.hamburger::before,
+.hamburger::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+
+.hamburger::before { top: -8px; }   /* top line */
+.hamburger::after  { top: 8px; }    /* bottom line */
+
+/* Turn hamburger into X when open */
+.nav-toggle[aria-expanded="true"] .hamburger {
+  background-color: transparent;
+}
+
+.nav-toggle[aria-expanded="true"] .hamburger::before {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.nav-toggle[aria-expanded="true"] .hamburger::after {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* ---------- Navigation (NO-JS MOBILE DEFAULT: visible) ---------- */
+.site-nav {
+  display: block;
+  width: 100%;                    /* full row under the logo */
+}
+
+/* ---------- JS ENHANCED (MOBILE: hamburger shows, menu collapses) ---------- */
+.js .nav-toggle {
+  display: block;
+}
+
+.js .site-nav {
+  display: none;
+}
+
+.js .site-nav.is-open {
+  display: block;
+}
+
+.nav-list {
+  list-style: none;               /* removes bullet points */
+  display: flex;
+  flex-direction: column;         /* stacked on phones */
+  gap: var(--space-xs);
+  padding-block: var(--space-sm);
+}
+
+.nav-list a {
+  display: block;
+  color: var(--color-white);
+  text-decoration: none;
+  font-weight: 600;
+  padding: var(--space-xs) 0;     /* bigger tap target on phones */
+}
+
+.nav-list a:hover,
+.nav-list a[aria-current="page"] {
+  color: var(--color-accent);
+}
+
+/* The Apply button needs its own padding back (see note below) */
+.nav-list .btn {
+  padding: var(--space-xs) var(--space-md);
+  margin-top: var(--space-xs);
+}
+
+.nav-list .btn:hover {
+  color: var(--color-white);
+}
+
+/* ---------- TABLET & UP: show the full menu in a row ---------- */
+@media (min-width: 768px) {
+  .js .nav-toggle {
+    display: none;                /* no hamburger on big screens */
+  }
+
+  .site-nav,
+  .js .site-nav {
+    display: block;
+    width: auto;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-md);
+    padding-block: 0;
+  }
+
+  .nav-list .btn {
+    margin-top: 0;
+  }
+}
+/* ---------- Hero ---------- */
+.hero {
+  background-color: var(--color-blue-light);
+  padding-block: var(--space-xl);
+}
+
+/* MOBILE FIRST: one column, stacked */
+.hero-inner {
+  display: grid;
+  gap: var(--space-lg);
+  align-items: center;
+}
+
+.hero-eyebrow {
+  display: inline-block;
+  background-color: var(--color-white);
+  color: var(--color-navy);
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: var(--space-sm);
+}
+
+.hero-title {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+}
+
+.hero-text {
+  font-size: 1.125rem;
+  color: var(--color-muted);
+  max-width: 55ch;
+  margin-bottom: var(--space-md);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;            /* buttons wrap onto 2 lines on tiny phones */
+  gap: var(--space-sm);
+}
+.hero-trust {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-md);
+  margin-top: var(--space-md);
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+.hero-trust span {
+  color: var(--color-blue);
+  font-weight: 700;
+}
+
+.hero-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;          /* fills the box without stretching */
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background-color: var(--color-white); /* shows while image loads */
+}
+
+/* TABLET & UP: two columns, text left, image right */
+@media (min-width: 768px) {
+  .hero-inner {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+}
+/* ---------- Reusable section wrapper ---------- */
+.section {
+  padding-block: var(--space-xl);
+}
+
+.section-alt {
+  background-color: var(--color-blue-light);  /* for alternating sections */
+}
+
+.section-header {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto var(--space-lg);   /* centered, space below */
+}
+.section-header h2 {
+  width: fit-content;
+  margin-inline: auto;
+  border-bottom: 3px solid var(--color-accent);
+  padding-bottom: var(--space-xs);
+}
+
+.eyebrow {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-blue);
+  margin-bottom: var(--space-xs);
+}
+
+.section-intro {
+  color: var(--color-muted);
+}
+
+/* ---------- Reusable responsive card grid ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: var(--space-md);
+}
+/* 4-column variant (avoids the 3 + 1 orphan row on tablets/laptops) */
+@media (min-width: 600px) {
+  .card-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card-grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.section-cta {
+  text-align: center;
+  margin-top: var(--space-lg);
+}
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+/* ---------- Footer ---------- */
+.site-footer {
+  background-color: var(--color-navy);
+  color: var(--color-on-dark-muted);
+  padding-top: var(--space-xl);
+  font-size: 0.95rem;
+}
+
+/* MOBILE FIRST: one column */
+.footer-grid {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+/* Tablet: 2 × 2 */
+@media (min-width: 600px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Laptop: 4 columns, the About column wider */
+@media (min-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  }
+}
+
+/* Footer links: soft by default, white on hover */
+.site-footer a {
+  color: var(--color-on-dark-muted);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: var(--color-white);
+  text-decoration: underline;
+}
+
+/* Logo must beat the rule above */
+.site-footer .footer-logo {
+  display: inline-block;
+  color: var(--color-white);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: var(--space-sm);
+}
+
+.site-footer .footer-logo:hover {
+  text-decoration: none;
+}
+
+/* Column headings: undo the global h2 styles */
+.footer-heading {
+  color: var(--color-white);
+  font-size: 1rem;
+  margin-bottom: var(--space-sm);
+}
+
+.footer-list {
+  list-style: none;
+  display: grid;
+  gap: var(--space-xs);
+}
+
+address {
+  font-style: normal;        /* browsers italicise <address> by default */
+}
+
+/* Social links as small outlined pills */
+.social-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-top: var(--space-sm);
+}
+
+.social-links a {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+}
+
+.social-links a:hover {
+  border-color: var(--color-white);
+  text-decoration: none;
+}
+
+/* Copyright bar */
+.footer-bottom {
+  margin-top: var(--space-xl);
+  padding-block: var(--space-md);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.footer-bottom p {
+  margin-bottom: 0;
+}
+/* ---------- Page banner (inner pages) ---------- */
+.page-banner {
+  background-color: var(--color-blue-light);
+  padding-block: var(--space-lg);
+}
+
+.page-banner h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.page-banner p {
+  color: var(--color-muted);
+  max-width: 60ch;
+  margin-bottom: 0;
+}
+
+/* ---------- Breadcrumb ---------- */
+.breadcrumb ol {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  margin-bottom: var(--space-sm);
+}
+
+/* Slash between items, but not before the first one */
+.breadcrumb li + li::before {
+  content: "/" / "";
+  margin-right: 0.5rem;
+}
+/* ---------- Split layout: text + image ---------- */
+.split {
+  display: grid;
+  gap: var(--space-lg);
+  align-items: center;
+}
+
+.split-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background-color: var(--color-blue-light);
+}
+/* Portrait photos (people) in a split */
+.split-image-portrait img {
+  aspect-ratio: 4 / 5;
+}
+.split-content .button-group {
+  margin-top: var(--space-md);
+}
+
+@media (min-width: 768px) {
+  .split {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Image moves to the left column on big screens */
+  .split-reverse .split-image {
+    order: -1;
+  }
+}
+/* ---------- Button group ---------- */
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.button-group-center {
+  justify-content: center;
+}
+/* Split variant: align columns to the top (for forms) */
+.split-top {
+  align-items: start;
+}
+
+/* Inside a split column, the form doesn't need its own max-width */
+.split .form {
+  max-width: none;
+}
+
+/* Responsive map */
+.map-embed {
+  margin-top: var(--space-md);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.map-embed iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 0;
+}

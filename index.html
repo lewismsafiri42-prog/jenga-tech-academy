@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jenga Tech Academy offers data science training, research support and data collection services in Nairobi.">
+  <title>Jenga Tech Academy | Data Science Training & Research</title>
+  <!-- IMAGE: images/favicon.svg (simple square logo mark, e.g. a "J" on blue) -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Font: Inter from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Our stylesheets: order matters -->
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <!-- Accessibility: lets keyboard users jump past the menu -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        <!-- IMAGE: your logo goes here later, e.g.
+             <img src="images/logo.svg" alt="" width="36" height="36"> -->
+        Jenga <span class="logo-accent">Tech</span> Academy
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Menu</span>
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="admissions.html#apply" class="btn btn-primary">Apply Now</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+<main id="main-content">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Nairobi · Online &amp; Evening Classes</p>
+
+        <h1 id="hero-title" class="hero-title">Turn Data into Decisions</h1>
+
+        <p class="hero-text">
+          Jenga Tech Academy offers practical data science training,
+          research paper support and professional data collection services for
+          students, researchers and organisations across East Africa.
+        </p>
+
+        <div class="hero-actions">
+          <a href="courses.html" class="btn btn-primary">Explore Courses</a>
+          <a href="services.html" class="btn btn-outline">Hire Our Team</a>
+        </div>
+        <ul class="hero-trust">
+          <li><span class="trust-icon" aria-hidden="true">✓</span> Evening &amp; weekend classes</li>
+          <li><span aria-hidden="true">✓</span> Certificate on completion</li>
+          <li><span aria-hidden="true">✓</span> Flexible payment plans</li>
+        </ul>
+      </div>
+
+      <div class="hero-image">
+        <!-- IMAGE: save your photo as images/hero/hero.jpg
+             Good choices: learners at laptops, or a data dashboard on screen.
+             Landscape shape works best (e.g. 1200 × 900 pixels). -->
+        <img
+          src="images/hero/hero.jpg"
+          alt="Placeholder: students analysing data on laptops in a classroom"
+          width="1200"
+          height="900"
+          fetchpriority="high">
+      </div>
+
+    </div>
+  </section>
+<section class="section" aria-labelledby="services-title">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="eyebrow">What We Do</p>
+      <h2 id="services-title">Training, Research and Data, all in one place</h2>
+      <p class="section-intro">
+        Whether you are a student, a researcher or an organisation,
+        we help you build skills, produce quality research and collect reliable data.
+      </p>
+    </div>
+
+    <div class="card-grid">
+
+      <article class="card">
+        <!-- ICON: images/services/icon-training.svg (simple line icon, ~56×56) -->
+        <img class="card-icon" src="images/services/icon-training.svg" alt="" width="56" height="56">
+        <h3>Data Science Training</h3>
+        <p>Hands-on courses for beginners and professionals, taught by practitioners.</p>
+        <ul class="dot-list" role="list">
+          <li>Python, R and SQL</li>
+          <li>Statistics and machine learning</li>
+          <li>Corporate team training</li>
+        </ul>
+        <a href="courses.html" class="card-link">Explore our courses <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="card">
+        <!-- ICON: images/services/icon-research.svg -->
+        <img class="card-icon" src="images/services/icon-research.svg" alt="" width="56" height="56">
+        <h3>Research Papers</h3>
+        <p>Expert support from proposal to final report for students and institutions.</p>
+        <ul class="dot-list" role="list">
+          <li>Proposal and concept note development</li>
+          <li>Data analysis and interpretation</li>
+          <li>Thesis and report review</li>
+        </ul>
+        <a href="services.html#research" class="card-link">Get research support <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="card">
+        <!-- ICON: images/services/icon-data.svg -->
+        <img class="card-icon" src="images/services/icon-data.svg" alt="" width="56" height="56">
+        <h3>Data Collection</h3>
+        <p>Reliable field and digital data collection for surveys, M&amp;E and baselines.</p>
+        <ul class="dot-list" role="list">
+          <li>Survey and questionnaire design</li>
+          <li>KoboToolbox and ODK setup</li>
+          <li>Data cleaning and quality checks</li>
+        </ul>
+        <a href="services.html#data-collection" class="card-link">Request data collection <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="card">
+        <!-- ICON: images/services/icon-me.svg -->
+        <img class="card-icon" src="images/services/icon-data.svg" alt="" width="56" height="56">
+        <h3>M&amp;E Consulting</h3>
+        <p>End-to-end monitoring, evaluation, accountability and learning systems for programmes and NGOs.</p>
+        <ul class="dot-list" role="list">
+          <li>Results frameworks and theory of change</li>
+          <li>Baseline, midline and endline evaluations</li>
+          <li>Indicator tracking and impact reporting</li>
+        </ul>
+        <a href="services.html#me-consulting" class="card-link">Explore M&amp;E consulting <span aria-hidden="true">→</span></a>
+      </article>
+
+    </div>
+  </div>
+</section>
+<section class="section section-alt" aria-labelledby="courses-title">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="eyebrow">Featured Courses</p>
+      <h2 id="courses-title">Start building in-demand data skills</h2>
+      <p class="section-intro">
+        Practical, project-based courses designed for working
+        professionals, with online evening classes and real datasets.
+      </p>
+    </div>
+
+    <div class="card-grid">
+
+      <!-- COURSE 1 -->
+      <article class="card course-card">
+        <!-- IMAGE: images/courses/python.jpg (landscape, ~800 × 500) -->
+        <img class="course-image" src="images/courses/python.jpg" alt="" width="800" height="500">
+        <div class="course-body">
+          <span class="badge">Beginner</span>
+          <h3>Data Analysis with Python</h3>
+          <dl class="course-meta">
+            <div><dt>Duration</dt><dd>12 weeks</dd></div>
+            <div><dt>Mode</dt><dd>Online, evenings</dd></div>
+            <div><dt>Starts</dt><dd><time datetime="2027-02-03">3 Feb 2027</time></dd></div>
+          </dl>
+          <p>Learn pandas, data cleaning and visualisation using real Kenyan datasets.</p>
+          <a href="courses.html#python" class="btn btn-primary course-btn">
+            View course<span class="visually-hidden">: Data Analysis with Python</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- COURSE 2 -->
+      <article class="card course-card">
+        <!-- IMAGE: images/courses/statistics.jpg -->
+        <img class="course-image" src="images/courses/statistics.jpg" alt="" width="800" height="500">
+        <div class="course-body">
+          <span class="badge">Beginner</span>
+          <h3>Statistics for Data Science</h3>
+          <dl class="course-meta">
+            <div><dt>Duration</dt><dd>8 weeks</dd></div>
+            <div><dt>Mode</dt><dd>Online, weekends</dd></div>
+            <div><dt>Starts</dt><dd><time datetime="2027-02-15">15 Feb 2027</time></dd></div>
+          </dl>
+          <p>Probability, hypothesis testing and regression, explained with practical examples.</p>
+          <a href="courses.html#statistics" class="btn btn-primary course-btn">
+            View course<span class="visually-hidden">: Statistics for Data Science</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- COURSE 3 -->
+      <article class="card course-card">
+        <!-- IMAGE: images/courses/machine-learning.jpg -->
+        <img class="course-image" src="images/courses/machine-learning.jpg" alt="" width="800" height="500">
+        <div class="course-body">
+          <span class="badge badge-intermediate">Intermediate</span>
+          <h3>Machine Learning Fundamentals</h3>
+          <dl class="course-meta">
+            <div><dt>Duration</dt><dd>10 weeks</dd></div>
+            <div><dt>Mode</dt><dd>Online, evenings</dd></div>
+            <div><dt>Starts</dt><dd><time datetime="2027-03-01">1 Mar 2027</time></dd></div>
+          </dl>
+          <p>Build, evaluate and explain classification and regression models.</p>
+          <a href="courses.html#machine-learning" class="btn btn-primary course-btn">
+            View course<span class="visually-hidden">: Machine Learning Fundamentals</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="section-cta">
+      <a href="courses.html" class="btn btn-outline">View all courses</a>
+    </div>
+
+  </div>
+</section>
+<section class="section" aria-labelledby="why-title">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="eyebrow">Why Jenga Tech</p>
+      <h2 id="why-title">Learn from people who do the work</h2>
+    </div>
+
+    <div class="card-grid card-grid-4">
+
+      <div class="feature">
+        <div class="feature-icon">
+          <!-- IMAGE: images/services/icon-practitioner.svg (line icon) -->
+          <img src="images/services/icon-practitioner.svg" alt="" width="32" height="32">
+        </div>
+        <h3>Taught by practitioners</h3>
+        <p>Our instructors bring real experience from statistical consulting, research and M&amp;E projects.</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">
+          <!-- IMAGE: images/services/icon-field-data.svg -->
+          <img src="images/services/icon-field-data.svg" alt="" width="32" height="32">
+        </div>
+        <h3>Real field data</h3>
+        <p>You practise on survey and programme data from across East Africa, not toy examples.</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">
+          <!-- IMAGE: images/services/icon-schedule.svg -->
+          <img src="images/services/icon-schedule.svg" alt="" width="32" height="32">
+        </div>
+        <h3>Flexible schedules</h3>
+        <p>Evening and weekend classes are designed around the lives of working professionals.</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">
+          <!-- IMAGE: images/services/icon-career.svg -->
+          <img src="images/services/icon-career.svg" alt="" width="32" height="32">
+        </div>
+        <h3>Career support</h3>
+        <p>Portfolio reviews, CV guidance and interview preparation help you land your next role.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="stats" aria-label="Jenga Tech Academy in numbers">
+  <div class="container">
+    <dl class="stats-grid">
+      <div class="stat"><dt>Learners trained</dt><dd>500+</dd></div>
+      <div class="stat"><dt>Research projects supported</dt><dd>20+</dd></div>
+      <div class="stat"><dt>Counties reached</dt><dd>15</dd></div>
+      <div class="stat"><dt>Partner organisations</dt><dd>10+</dd></div>
+    </dl>
+  </div>
+</section>
+<section class="section section-alt" aria-labelledby="testimonials-title">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="eyebrow">Testimonials</p>
+      <h2 id="testimonials-title">What our learners and clients say</h2>
+    </div>
+
+    <div class="card-grid">
+
+      <figure class="card testimonial">
+        <blockquote>
+          <p>The evening classes fitted around my job, and every project used the kind of data I deal with at work.</p>
+        </blockquote>
+        <figcaption>
+          <!-- IMAGE: images/team/testimonial-1.jpg (square, ~96 × 96) -->
+          <img class="testimonial-photo" src="images/team/testimonial-1.jpg" alt="" width="48" height="48">
+          <span>
+            <span class="testimonial-name">Bernard Kobia</span>
+            <span class="testimonial-role">Data Analysis with Python</span>
+          </span>
+        </figcaption>
+      </figure>
+
+      <figure class="card testimonial">
+        <blockquote>
+          <p>Their team designed our survey tools, trained our enumerators and delivered clean data on schedule.</p>
+        </blockquote>
+        <figcaption>
+          <!-- IMAGE: images/team/testimonial-2.jpg -->
+          <img class="testimonial-photo" src="images/team/testimonial-2.jpg" alt="" width="48" height="48">
+          <span>
+            <span class="testimonial-name">Kaberia Bariu</span>
+            <span class="testimonial-role">Programme Manager, NGO</span>
+          </span>
+        </figcaption>
+      </figure>
+
+      <figure class="card testimonial">
+        <blockquote>
+          <p>The analysis support helped me finish my thesis and defend my results with confidence.</p>
+        </blockquote>
+        <figcaption>
+          <!-- IMAGE: images/team/testimonial-3.jpg -->
+          <img class="testimonial-photo" src="images/team/testimonial-3.jpg" alt="" width="48" height="48">
+          <span>
+            <span class="testimonial-name">Ezekiel Msafiri</span>
+            <span class="testimonial-role">MSc Student</span>
+          </span>
+        </figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="cta-title">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Get Started</p>
+      <h2 id="cta-title">Ready to turn data into confident decisions?</h2>
+      <p class="section-intro">
+        Join our upcoming online evening cohort or partner with our research team for your next survey and evaluation project.
+      </p>
+    </div>
+
+    <div class="cta-actions">
+      <a href="admissions.html#apply" class="btn btn-primary">Apply Now</a>
+      <a href="contact.html" class="btn btn-outline">Talk to Us</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <!-- Column 1: About -->
+      <div class="footer-col">
+        <a href="index.html" class="footer-logo">
+          Jenga <span class="logo-accent">Tech</span> Academy
+        </a>
+        <p>
+          Practical data science training, research support and data collection
+          services for learners and organisations across East Africa.
+        </p>
+        <ul class="social-links" role="list">
+          <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+          <li><a href="https://x.com/">X</a></li>
+          <li><a href="https://www.facebook.com/">Facebook</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2: Quick links -->
+      <nav class="footer-col" aria-label="Footer">
+        <h2 class="footer-heading">Quick Links</h2>
+        <ul class="footer-list" role="list">
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Column 3: Services -->
+      <div class="footer-col">
+        <h2 class="footer-heading">Services</h2>
+        <ul class="footer-list" role="list">
+          <li><a href="services.html#training">Data Science Training</a></li>
+          <li><a href="services.html#research">Research Papers</a></li>
+          <li><a href="services.html#data-collection">Data Collection</a></li>
+          <li><a href="services.html#me-consulting">M&amp;E Consulting</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact -->
+      <div class="footer-col">
+        <h2 class="footer-heading">Contact Us</h2>
+        <address>
+          <ul class="footer-list" role="list">
+            <li>Westlands, Nairobi, Kenya</li>
+            <li><a href="mailto:hello@jengatech.academy">hello@jengatech.academy</a></li>
+            <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+            <li>Mon–Fri: 8:00 am – 5:00 pm</li>
+            <li>Evening classes: 6:00 pm – 9:00 pm</li>
+          </ul>
+        </address>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year">2026</span> Jenga Tech Academy. All rights reserved.</p>
+    </div>
+
+  </div>
+</footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Data science courses in Python, R, SQL, statistics, machine learning and M&amp;E survey design, taught online in evening and weekend classes.">
+  <title>Courses | Jenga Tech Academy</title>
+  <!-- IMAGE: images/favicon.svg (simple square logo mark, e.g. a "J" on blue) -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Font: Inter from Google Fonts -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <!-- Our stylesheets: order matters -->
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body id="top">
+  <!-- Accessibility: lets keyboard users jump past the menu -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        Jenga <span class="logo-accent">Tech</span> Academy
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Menu</span>
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html" aria-current="page">Courses</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="admissions.html#apply" class="btn btn-primary">Apply Now</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+<section class="page-banner" aria-labelledby="page-title">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol role="list">
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Courses</li>
+      </ol>
+    </nav>
+
+    <h1 id="page-title">Our Courses</h1>
+    <p>
+      Practical, project-based courses for beginners and working professionals.
+      Every course runs online, in the evenings or at weekends, and uses real
+      datasets from across East Africa.
+    </p>
+  </div>
+</section>
+<section class="section" aria-labelledby="all-courses-title">
+  <div class="container">
+
+        <div class="section-header">
+      <p class="eyebrow">Choose Your Path</p>
+      <h2 id="all-courses-title">Six courses, one goal: job-ready data skills</h2>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="Filter courses by level" hidden>
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All courses</button>
+      <button type="button" class="filter-btn" data-filter="beginner" aria-pressed="false">Beginner</button>
+      <button type="button" class="filter-btn" data-filter="intermediate" aria-pressed="false">Intermediate</button>
+      <button type="button" class="filter-btn" data-filter="short" aria-pressed="false">Short courses</button>
+    </div>
+    <p class="filter-status" id="filter-status" aria-live="polite"></p>
+
+    <div class="card-grid">
+
+      <!-- COURSE 1: PYTHON -->
+      <article class="card course-card" id="python" data-level="beginner" data-weeks="12">
+        <img class="course-image" src="images/courses/python.jpg" alt="" width="800" height="500">
+        <div class="course-body">
+          <span class="badge">Beginner</span>
+          <h3>Data Analysis with Python</h3>
+          <dl class="course-meta">
+            <div><dt>Duration</dt><dd>12 weeks</dd></div>
+            <div><dt>Mode</dt><dd>Online, evenings</dd></div>
+            <div><dt>Starts</dt><dd><time datetime="2027-02-03">3 Feb 2027</time></dd></div>
+          </dl>
+          <p>Learn pandas, data cleaning and visualisation using real Kenyan datasets.</p>
+          <a href="admissions.html?course=python#apply" class="btn btn-primary course-btn">
+            Apply now<span class="visually-hidden">: Data Analysis with Python</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- COURSE 2: STATISTICS -->
+      <article class="card course-card" id="statistics" data-level="beginner" data-weeks="8">
+        <img class="course-image" src="images/courses/statistics.jpg" alt="" width="800" height="500">
+        <div class="course-body">
+          <span class="badge">Beginner</span>
+          <h3>Statistics for Data Science</h3>
+          <dl class="course-meta">
+            <div><dt>Duration</dt><dd>8 weeks</dd></div>
+            <div><dt>Mode</dt><dd>Online, weekends</dd></div>
+            <div><dt>Starts</dt><dd><time datetime="2027-02-15">15 Feb 2027</time></dd></div>
+          </dl>
+          <p>Probability, hypothesis testing and regression, explained with practical examples.</p>
+          <a href="admissions.html?course=statistics#apply" class="btn btn-primary course-btn">
+            Apply now<span class="visually-hidden">: Statistics for Data Science</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- COURSE 3: MACHINE LEARNING -->
+      <article class="card course-card" id="machine-learning" data-level="intermediate" data-weeks="10">
+        <img class="course-image" src="images/courses/machine-learning.jpg" alt="" width="800" height="500">
+        <div class="course-body">
+          <span class="badge badge-intermediate">Intermediate</span>
+          <h3>Machine Learning Fundamentals</h3>
+          <dl class="course-meta">
+            <div><dt>Duration</dt><dd>10 weeks</dd></div>
+            <div><dt>Mode</dt><dd>Online, evenings</dd></div>
+            <div><dt>Starts</dt><dd><time datetime="2027-03-01">1 Mar 2027</time></dd></div>
+          </dl>
+          <p>Build, evaluate and explain classification and regression models.</p>
+          <a href="admissions.html?course=machine-learning#apply" class="btn btn-primary course-btn">
+            Apply now<span class="visually-hidden">: Machine Learning Fundamentals</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- COURSE 4: R PROGRAMMING -->
+      <article class="card course-card" id="r-programming" data-level="beginner" data-weeks="8">
+        <img class="course-image" src="images/courses/r-programming.jpg" alt="" width="800" height="500">
+        <div class="course-body">
+          <span class="badge">Beginner</span>
+          <h3>R Programming for Data Analysis</h3>
+          <dl class="course-meta">
+            <div><dt>Duration</dt><dd>8 weeks</dd></div>
+            <div><dt>Mode</dt><dd>Online, weekends</dd></div>
+            <div><dt>Starts</dt><dd><time datetime="2027-02-13">13 Feb 2027</time></dd></div>
+          </dl>
+          <p>Clean, analyse and visualise data with the tidyverse, and produce reproducible reports with R Markdown.</p>
+          <a href="admissions.html?course=r-programming#apply" class="btn btn-primary course-btn">
+            Apply now<span class="visually-hidden">: R Programming for Data Analysis</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- COURSE 5: SQL -->
+      <article class="card course-card" id="sql" data-level="beginner" data-weeks="6">
+        <img class="course-image" src="images/courses/sql.jpg" alt="" width="800" height="500">
+        <div class="course-body">
+          <span class="badge">Beginner</span>
+          <h3>SQL for Data Analysts</h3>
+          <dl class="course-meta">
+            <div><dt>Duration</dt><dd>6 weeks</dd></div>
+            <div><dt>Mode</dt><dd>Online, evenings</dd></div>
+            <div><dt>Starts</dt><dd><time datetime="2027-03-01">1 Mar 2027</time></dd></div>
+          </dl>
+          <p>Query, join and summarise data in relational databases, from your first SELECT to window functions.</p>
+          <a href="admissions.html?course=sql#apply" class="btn btn-primary course-btn">
+            Apply now<span class="visually-hidden">: SQL for Data Analysts</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- COURSE 6: M&E AND SURVEY DESIGN -->
+      <article class="card course-card" id="me-survey-design" data-level="intermediate" data-weeks="8">
+        <img class="course-image" src="images/courses/me-survey.jpg" alt="" width="800" height="500">
+        <div class="course-body">
+          <span class="badge badge-intermediate">Intermediate</span>
+          <h3>M&amp;E and Survey Design</h3>
+          <dl class="course-meta">
+            <div><dt>Duration</dt><dd>8 weeks</dd></div>
+            <div><dt>Mode</dt><dd>Online, weekends</dd></div>
+            <div><dt>Starts</dt><dd><time datetime="2027-03-06">6 Mar 2027</time></dd></div>
+          </dl>
+          <p>Design results frameworks, build digital survey tools in KoboToolbox and ODK, and report on indicators.</p>
+          <a href="admissions.html?course=me-survey-design#apply" class="btn btn-primary course-btn">
+            Apply now<span class="visually-hidden">: M&amp;E and Survey Design</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+<section class="section section-alt" aria-labelledby="faq-title">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-title">Questions about our courses</h2>
+    </div>
+
+    <div class="faq">
+
+      <details class="faq-item">
+        <summary>Do I need any experience before I join?</summary>
+        <div class="faq-answer">
+          <p>No. Our beginner courses start from the basics. You only need to be comfortable using a computer and willing to practise for a few hours each week.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How are classes delivered?</summary>
+        <div class="faq-answer">
+          <p>All classes run live online on Google Meet, in the evenings or at weekends. Recordings and notebooks are shared after every session, so you can catch up if you miss a class.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What equipment do I need?</summary>
+        <div class="faq-answer">
+          <p>A laptop with at least 8 GB of RAM and a stable internet connection. We help you install all the free software you need in the first week.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Can I pay in instalments?</summary>
+        <div class="faq-answer">
+          <p>Yes. You can pay the full fee upfront or split it into monthly instalments. See the Admissions page for current fees and payment plans.</p>
+        </div>
+      </details>
+            <details class="faq-item">
+        <summary>Will I receive a certificate after completing a course?</summary>
+        <div class="faq-answer">
+          <p>Yes. Every learner who completes the coursework and final capstone project receives a verified Jenga Tech Academy certificate to showcase on their CV and LinkedIn profile.</p>
+        </div>
+      </details>
+
+
+    </div>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Column 1: About -->
+        <div class="footer-col">
+          <a href="index.html" class="footer-logo">
+            Jenga <span class="logo-accent">Tech</span> Academy
+          </a>
+          <p>
+            Practical data science training, research support and data collection
+            services for learners and organisations across East Africa.
+          </p>
+          <ul class="social-links" role="list">
+            <li><a href="https://linkedin.com">LinkedIn</a></li>
+            <li><a href="https://x.com">X</a></li>
+            <li><a href="https://facebook.com">Facebook</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 2: Quick links -->
+        <nav class="footer-col" aria-label="Footer">
+          <h2 class="footer-heading">Quick Links</h2>
+          <ul class="footer-list" role="list">
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Column 3: Services -->
+        <div class="footer-col">
+          <h2 class="footer-heading">Services</h2>
+          <ul class="footer-list" role="list">
+            <li><a href="services.html#training">Data Science Training</a></li>
+            <li><a href="services.html#research">Research Papers</a></li>
+            <li><a href="services.html#data-collection">Data Collection</a></li>
+            <li><a href="services.html#me-consulting">M&amp;E Consulting</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact -->
+        <div class="footer-col">
+          <h2 class="footer-heading">Contact Us</h2>
+          <address>
+            <ul class="footer-list" role="list">
+              <li>Westlands, Nairobi, Kenya</li>
+              <li><a href="mailto:hello@jengatech.academy">hello@jengatech.academy</a></li>
+              <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+              <li>Mon–Fri: 8:00 am – 5:00 pm</li>
+              <li>Evening classes: 6:00 pm – 9:00 pm</li>
+            </ul>
+          </address>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Jenga Tech Academy. All rights reserved.</p>
+        <a href="#top" class="back-to-top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

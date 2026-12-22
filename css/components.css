@@ -1,0 +1,438 @@
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid transparent;      /* NEW: every button gets an invisible border */
+  border-radius: var(--radius-pill);
+  font: inherit;          /* use the site font, not the browser's button font */
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;        /* hand cursor, like links */
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* NEW: outline button: secondary action */
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-navy);
+  border-color: var(--color-navy);
+}
+
+.btn-outline:hover {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+/* ---------- Card ---------- */
+.card {
+  display: flex;
+  flex-direction: column;           /* stack contents vertically */
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-md);
+  box-shadow: var(--shadow);
+}
+
+.card-icon {
+  width: 56px;
+  height: 56px;
+  margin-bottom: var(--space-sm);
+}
+
+.card p {
+  color: var(--color-muted);
+}
+
+/* Custom bullet points using your accent color */
+.card-points {
+  list-style: none;
+  margin-bottom: var(--space-md);
+}
+
+.card-points li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+.dot-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;               /* turns the square into a dot */
+  background-color: var(--color-accent);
+}
+
+.card-link {
+  margin-top: auto;                 /* pushes the link to the bottom */
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.card-link:hover {
+  text-decoration: underline;
+}
+/* ---------- Course card (modifier of .card) ---------- */
+.course-card {
+  padding: 0;                 /* image goes edge to edge */
+  overflow: hidden;           /* clips image corners to the card's radius */
+}
+
+.course-image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background-color: var(--color-blue-light);  /* visible until image loads */
+}
+
+.course-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;               /* fill the remaining card height */
+  padding: var(--space-md);
+}
+
+/* ---------- Badge ---------- */
+.badge {
+  align-self: flex-start;     /* shrink to fit text, don't stretch */
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: var(--space-xs);
+  background-color: var(--color-blue-light);
+  color: var(--color-navy);
+}
+
+.badge-intermediate {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+/* ---------- Course meta (duration, mode) ---------- */
+.course-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-md);
+  font-size: 0.875rem;
+  margin-bottom: var(--space-sm);
+}
+
+.course-meta dt {
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.course-meta dd {
+  color: var(--color-muted);
+}
+
+.course-btn {
+  margin-top: auto;           /* push button to the bottom */
+  align-self: flex-start;     /* don't stretch full width */
+}
+
+/* Highlight the card you arrived at via a #link */
+.course-card:target {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+}
+/* ---------- FAQ ---------- */
+.faq {
+  max-width: 760px;
+  margin-inline: auto;
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.faq-item {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  font-weight: 600;
+  color: var(--color-navy);
+  cursor: pointer;
+  list-style: none;                  /* hide default triangle */
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;                     /* hide triangle in Safari */
+}
+
+/* Our own + / − icon */
+.faq-item summary::after {
+  content: "+" / "";
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--color-blue);
+}
+
+.faq-item[open] summary::after {
+  content: "−" / "";
+}
+
+.faq-answer {
+  padding: 0 var(--space-md) var(--space-md);
+}
+
+.faq-answer p {
+  color: var(--color-muted);
+  margin-bottom: 0;
+}
+/* ---------- Numbered steps (CSS counters) ---------- */
+.steps {
+  list-style: none;
+  display: grid;
+  gap: var(--space-md);
+  counter-reset: step;               /* start a counter called "step" at 0 */
+}
+
+.step {
+  counter-increment: step;           /* +1 for each step */
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-md);
+}
+
+/* The number circle */
+.step::before {
+  content: counter(step) / "";       /* show the number, hide it from screen readers */
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: var(--space-sm);
+  border-radius: 50%;
+  background-color: var(--color-blue);
+  color: var(--color-white);
+  font-weight: 700;
+}
+
+.step p {
+  color: var(--color-muted);
+  margin-bottom: 0;
+}
+/* ---------- Table ---------- */
+.table-wrap {
+  overflow-x: auto;                 /* scroll sideways on small screens */
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.fees-table {
+  width: 100%;
+  min-width: 640px;                 /* never squash below this; scroll instead */
+  border-collapse: collapse;        /* single lines between cells, not double */
+}
+
+.fees-table caption {
+  text-align: left;
+  padding: var(--space-sm) var(--space-md);
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.fees-table th,
+.fees-table td {
+  padding: 0.85rem var(--space-md);
+  text-align: left;
+  border-top: 1px solid var(--color-border);
+}
+
+.fees-table thead th {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-top: none;
+}
+
+.fees-table tbody th {
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+/* Zebra stripes for easier row reading */
+.fees-table tbody tr:nth-child(even) {
+  background-color: var(--color-blue-light);
+}
+
+/* Numbers: right-aligned, equal-width digits */
+.fees-table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+/* ---------- Forms ---------- */
+.form {
+  max-width: 760px;
+  margin-inline: auto;
+  padding: var(--space-md);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* MOBILE FIRST: one column */
+.form-grid {
+  display: grid;
+  gap: var(--space-md);
+}
+
+/* Tablet up: two columns */
+@media (min-width: 600px) {
+  .form {
+    padding: var(--space-lg);
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Some fields span both columns */
+.form-group-full {
+  grid-column: 1 / -1;
+}
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin-bottom: 0.35rem;
+}
+
+.form-hint {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  margin-bottom: 0.35rem;
+}
+
+.required {
+  color: var(--color-error);
+}
+
+/* Text inputs, selects and textareas */
+.form-control {
+  width: 100%;
+  font: inherit;
+  color: var(--color-text);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-input-border);
+  border-radius: 8px;
+  padding: 0.7rem 0.85rem;
+}
+
+.form-control:focus-visible {
+  border-color: var(--color-blue);
+  outline: 3px solid var(--color-blue);
+  outline-offset: 2px;
+}
+
+textarea.form-control {
+  resize: vertical;                /* user can make it taller, not wider */
+  min-height: 8rem;
+}
+
+/* Fieldset: remove default box */
+.form-fieldset {
+  border: none;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-md);
+}
+
+.radio-option,
+.checkbox-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.radio-option input,
+.checkbox-option input {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.15rem;
+  flex-shrink: 0;                  /* never squash the box */
+  accent-color: var(--color-blue); /* blue ticks and dots */
+}
+
+.form .btn {
+  margin-top: var(--space-md);
+}
+.card h3 {
+  margin-top: var(--space-md);
+}
+
+.card h3:first-child {
+  margin-top: 0;
+}
+/* ---------- Course filter ---------- */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-sm);
+}
+
+.filter-btn {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.5rem 1.1rem;
+  border: 2px solid var(--color-blue);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-white);
+  color: var(--color-blue);
+}
+
+.filter-btn:hover {
+  background-color: var(--color-blue-light);
+}
+
+/* The active filter: style follows the ARIA state */
+.filter-btn[aria-pressed="true"] {
+  background-color: var(--color-blue);
+  color: var(--color-white);
+}
+
+.filter-status {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  margin-bottom: var(--space-md);
+}
+
+/* Red border only AFTER the user has interacted with a field */
+.form-control:user-invalid {
+  border-color: var(--color-error);
+}
+
+.form-status {
+  margin-top: var(--space-sm);
+  margin-bottom: 0;
+  font-weight: 600;
+  color: var(--color-success);
+}

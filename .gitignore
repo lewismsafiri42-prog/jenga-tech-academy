@@ -1,0 +1,9 @@
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Mac system files
+.DS_Store
+
+# VS Code personal settings
+.vscode/

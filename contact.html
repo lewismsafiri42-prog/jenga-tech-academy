@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Jenga Tech Academy about courses, corporate training, research support, data collection or M&amp;E consulting. Based in Westlands, Nairobi.">
+  <title>Contact Us | Jenga Tech Academy</title>
+  <!-- IMAGE: images/favicon.svg (simple square logo mark, e.g. a "J" on blue) -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Font: Inter from Google Fonts -->
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <!-- Our stylesheets: order matters -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body id="top">
+  <!-- Accessibility: lets keyboard users jump past the menu -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        Jenga <span class="logo-accent">Tech</span> Academy
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Menu</span>
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a href="admissions.html#apply" class="btn btn-primary">Apply Now</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- BANNER -->
+    <section class="page-banner" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol role="list">
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Contact</li>
+          </ol>
+        </nav>
+        <h1 id="page-title">Contact Us</h1>
+        <p>
+          Have a question about a course, or a project you would like to discuss?
+          Send us a message and we will reply within one working day.
+        </p>
+      </div>
+    </section>
+
+    <!-- FORM + DETAILS -->
+    <section class="section" aria-labelledby="contact-form-title">
+      <div class="container split split-top">
+
+        <!-- Left: form -->
+        <div>
+          <h2 id="contact-form-title">Send us a message</h2>
+          <p class="form-hint">Fields marked with <span class="required" aria-hidden="true">*</span> are required.</p>
+
+          <form class="form" id="contact-form"
+                action="https://script.google.com/macros/s/AKfycbwtBj1SL27vYehDKTafQ8xEJQT3bIYyP-BAPpoU_JScr-0zum7dczP-03FcTrAD6f8BTg/exec" method="POST"
+                data-success="Your message has been received. We will reply within one working day.">
+
+            <input type="hidden" name="form_type" value="contact">
+            <input type="checkbox" name="botcheck" hidden>
+
+
+            <div class="form-grid">
+
+              <div class="form-group">
+                <label class="form-label" for="contact-name">
+                  Full name <span class="required" aria-hidden="true">*</span>
+                </label>
+                <input class="form-control" type="text" id="contact-name" name="name"
+                       autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-email">
+                  Email address <span class="required" aria-hidden="true">*</span>
+                </label>
+                <input class="form-control" type="email" id="contact-email" name="email"
+                       autocomplete="email" required>
+              </div>
+
+              <div class="form-group form-group-full">
+                <label class="form-label" for="contact-subject">
+                  What is your enquiry about? <span class="required" aria-hidden="true">*</span>
+                </label>
+                <select class="form-control" id="contact-subject" name="topic" required>
+                  <option value="">Select a topic</option>
+                  <option value="courses">Courses and admissions</option>
+                  <option value="training">Corporate or team training</option>
+                  <option value="research">Research paper support</option>
+                  <option value="data-collection">Data collection</option>
+                  <option value="me-consulting">M&amp;E consulting</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+
+                            <!-- Optional on purpose: we can always reply by email (required field).
+                   Phone field below covers Phone/WhatsApp choices. -->
+              <fieldset class="form-group form-group-full form-fieldset">
+                <legend class="form-label">Preferred way to reply</legend>
+                <div class="radio-group">
+                  <label class="radio-option">
+                    <input type="radio" name="reply-method" value="email" checked>
+                    Email
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="reply-method" value="phone">
+                    Phone call
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="reply-method" value="whatsapp">
+                    WhatsApp
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="form-group form-group-full">
+                <label class="form-label" for="contact-phone">Phone or WhatsApp number</label>
+                <p class="form-hint" id="contact-phone-hint">Needed only if you choose Phone call or WhatsApp. Include your country code.</p>
+                <input class="form-control" type="tel" id="contact-phone" name="phone"
+                       autocomplete="tel" aria-describedby="contact-phone-hint">
+              </div>
+
+              <div class="form-group form-group-full">
+                <label class="form-label" for="contact-message">
+                  Message <span class="required" aria-hidden="true">*</span>
+                </label>
+                <p class="form-hint" id="message-hint">For projects, include your timeline and approximate budget if you know them.</p>
+                <textarea class="form-control" id="contact-message" name="message" rows="6"
+                          aria-describedby="message-hint" required></textarea>
+              </div>
+
+            </div>
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- Right: details -->
+        <aside class="card" aria-labelledby="details-title">
+          <h2 id="details-title">Contact details</h2>
+          <address>
+            <ul class="dot-list" role="list">
+              <li>Westlands, Nairobi, Kenya</li>
+              <li><a href="mailto:hello@jengatech.academy">hello@jengatech.academy</a></li>
+              <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+            </ul>
+          </address>
+
+          <h3>Office hours</h3>
+          <ul class="dot-list" role="list">
+            <li>Monday to Friday: 8:00 am – 5:00 pm</li>
+            <li>Evening classes: 6:00 pm – 9:00 pm</li>
+            <li>Saturday classes: 9:00 am – 1:00 pm</li>
+          </ul>
+
+          <div class="map-embed">
+            <iframe
+              title="Map showing Jenga Tech Academy's location in Westlands, Nairobi"
+              src="https://www.google.com/maps?q=Westlands,Nairobi&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Column 1: About -->
+        <div class="footer-col">
+          <a href="index.html" class="footer-logo">
+            Jenga <span class="logo-accent">Tech</span> Academy
+          </a>
+          <p>
+            Practical data science training, research support and data collection
+            services for learners and organisations across East Africa.
+          </p>
+          <ul class="social-links" role="list">
+            <li><a href="https://linkedin.com">LinkedIn</a></li>
+            <li><a href="https://x.com">X</a></li>
+            <li><a href="https://facebook.com">Facebook</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 2: Quick links -->
+        <nav class="footer-col" aria-label="Footer">
+          <h2 class="footer-heading">Quick Links</h2>
+          <ul class="footer-list" role="list">
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Column 3: Services -->
+        <div class="footer-col">
+          <h2 class="footer-heading">Services</h2>
+          <ul class="footer-list" role="list">
+            <li><a href="services.html#training">Data Science Training</a></li>
+            <li><a href="services.html#research">Research Papers</a></li>
+            <li><a href="services.html#data-collection">Data Collection</a></li>
+            <li><a href="services.html#me-consulting">M&amp;E Consulting</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact -->
+        <div class="footer-col">
+          <h2 class="footer-heading">Contact Us</h2>
+          <address>
+            <ul class="footer-list" role="list">
+              <li>Westlands, Nairobi, Kenya</li>
+              <li><a href="mailto:hello@jengatech.academy">hello@jengatech.academy</a></li>
+              <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+              <li>Mon–Fri: 8:00 am – 5:00 pm</li>
+              <li>Evening classes: 6:00 pm – 9:00 pm</li>
+            </ul>
+          </address>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Jenga Tech Academy. All rights reserved.</p>
+        <a href="#top" class="back-to-top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
