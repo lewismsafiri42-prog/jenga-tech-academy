@@ -11,4 +11,5 @@
 | 2026-12-17 | Reply method optional, Email pre-selected | Email is required, so we can always reply |
 
 | 2026-12-20 | Keep both Admissions and Apply Now in header nav | Admissions goes to page top; Apply Now jumps straight to #apply |
+
 | 2026-12-22 | Track the project with Git | Version history and safe undo |
