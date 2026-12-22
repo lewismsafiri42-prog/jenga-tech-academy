@@ -1,5 +1,7 @@
 # Jenga Tech Academy: practice website
 
+**Live site:** https://lewismsafiri42-prog.github.io/jenga-tech-academy/
+
 ## Design decisions
 
 | Date | Decision | Reason |
