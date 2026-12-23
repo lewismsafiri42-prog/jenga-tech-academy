@@ -4,7 +4,7 @@
    ========================================= */
 :root {
   /* Colors: blue theme */
-  --color-navy: red;        /* header, footer, headings */
+  --color-navy: #0B2545;        /* header, footer, headings */
   --color-blue: #165DC0;        /* buttons, links */
   --color-blue-dark: #0F4691;   /* hover state for buttons/links */
   --color-blue-light: #EAF2FD;  /* soft section backgrounds */
